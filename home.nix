@@ -27,6 +27,9 @@
     fzf
     bat
 
+    # Área de transferência no Wayland (wl-copy/wl-paste)
+    wl-clipboard
+
     opencode
 
     ncdu
