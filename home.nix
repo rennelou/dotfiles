@@ -31,6 +31,7 @@
     wl-clipboard
 
     opencode
+    claude-code
 
     ncdu
     yazi
