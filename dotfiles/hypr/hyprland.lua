@@ -21,6 +21,13 @@ hl.monitor({
     scale    = "1",
 })
 
+hl.monitor({
+    output   = "HDMI-A-2",
+    mode     = "2560x1080@60",
+    position = "0x0",
+    scale    = "1",
+})
+
 
 ---------------------
 ---- MY PROGRAMS ----
@@ -331,6 +338,6 @@ hl.layer_rule({
   blur_popups = true,
 })
 
-hl.window_rule({ match = { class = "google-chrome" }, tag = "+hyprglass_theme_dark", opacity = "0.9 0.85" })
-hl.window_rule({ match = { class = "kitty" }, tag = "+hyprglass_theme_dark", opacity = "0.9 0.85" })
+hl.window_rule({ match = { class = "google-chrome" }, opacity = "0.9 0.85" })
+hl.window_rule({ match = { class = "kitty" }, opacity = "0.9 0.85" })
 
